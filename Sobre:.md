@@ -1,6 +1,6 @@
 **Business Connection: A rede social que irá conectar o seu perfil profissional à empresa ideal.**
 
-A plataforma foi criada para auxiliar as instituições de ensino que possuem em seu planejamento de curso o estágio obrigatório. Algumas funções já foram implementadas, como:
+A plataforma foi criada para auxiliar as instituições de ensino que possuem em seu planejamento de curso o estágio obrigatório, fazendo com que a plataforma se torne uma espécie de _LinkedIn _com o foco somente nos estagiários. Algumas funções já foram implementadas, como:
 * Cadastro dos alunos;
 * Cadastro da COERI;
 * Cadastro das empresas;
