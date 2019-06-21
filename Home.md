@@ -1,4 +1,5 @@
-# Business Connection: ## A rede social que irá conectar o seu perfil profissional à empresa ideal.
+**Business Connection: A rede social que irá conectar o seu perfil profissional à empresa ideal.**
+
 A plataforma foi criada para auxiliar as instituições de ensino que possuem em seu planejamento de curso o estágio obrigatório. Algumas funções já foram implementadas, como:
 * Cadastro dos alunos;
 * Cadastro da COERI;
